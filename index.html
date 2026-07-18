@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Portfolio<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()"><i class='bx bx-menu'></i></div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="greeting">Hello, I'm</p>
+      <h1 class="name">Abdul Wasay</h1>
+      <h2 class="role">Web Developer <span class="typed"></span></h2>
+      <p class="bio">I build beautiful, responsive and modern web experiences.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/aw3922179-source" target="_blank"><i class='bx bxl-github'></i></a>
+        <a href="#"><i class='bx bxl-linkedin'></i></a>
+        <a href="#"><i class='bx bxl-twitter'></i></a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <div class="img-circle">
+        <img src="https://avatars.githubusercontent.com/u/9919?s=200" alt="Profile"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about-content">
+      <p>I am a passionate developer with experience in building modern web applications. I love turning ideas into reality through clean and efficient code.</p>
+      <div class="stats">
+        <div class="stat"><h3>10+</h3><p>Projects</p></div>
+        <div class="stat"><h3>2+</h3><p>Years Exp.</p></div>
+        <div class="stat"><h3>5+</h3><p>Clients</p></div>
+      </div>
+      <a href="#" class="btn primary">Download CV</a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card"><i class='bx bxl-html5'></i><p>HTML</p></div>
+      <div class="skill-card"><i class='bx bxl-css3'></i><p>CSS</p></div>
+      <div class="skill-card"><i class='bx bxl-javascript'></i><p>JavaScript</p></div>
+      <div class="skill-card"><i class='bx bxl-php'></i><p>PHP</p></div>
+      <div class="skill-card"><i class='bx bx-data'></i><p>MySQL</p></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-img"><img src="https://api.screenshotmachine.com/?url=https://aw3922179-source.github.io/e-project/&dimension=400x220&zoom=100" alt="TheatreWorld"/></div>
+        <div class="project-info">
+          <h3>TheatreWorld</h3>
+          <p>A modern theatre booking website featuring live performances, featured artists, and upcoming events. Users can explore venues, browse shows across languages and cultures, and get in touch for bookings.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="project-links">
+            <a href="https://github.com/aw3922179-source/e-project" target="_blank"><i class='bx bxl-github'></i> Code</a>
+            <a href="https://aw3922179-source.github.io/e-project/" target="_blank"><i class='bx bx-link-external'></i> Live</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img"><img src="https://api.screenshotmachine.com/?url=https://aw3922179-source.github.io/Wings-Of-Wisdom/&dimension=400x220&zoom=100" alt="Wings of Wisdom"/></div>
+        <div class="project-info">
+          <h3>Wings of Wisdom</h3>
+          <p>A modern Nobel Prize platform celebrating excellence in human achievement. Features Nobel Prize categories, recent laureates, and an interactive quiz to test your Nobel knowledge.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+          <div class="project-links">
+            <a href="https://github.com/aw3922179-source/Wings-Of-Wisdom" target="_blank"><i class='bx bxl-github'></i> Code</a>
+            <a href="https://aw3922179-source.github.io/Wings-Of-Wisdom/" target="_blank"><i class='bx bx-link-external'></i> Live</a>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact <span>Me</span></h2>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <p><i class='bx bx-envelope'></i> your@email.com</p>
+        <p><i class='bx bx-phone'></i> +92 300 0000000</p>
+        <p><i class='bx bx-map'></i> Pakistan</p>
+      </div>
+      <form class="contact-form" onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required/>
+        <input type="email" placeholder="Your Email" required/>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with ❤️ by <span>Abdul Wasay</span> &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
